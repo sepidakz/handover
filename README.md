@@ -52,4 +52,4 @@ With less movement it knows people less well. The share of comparisons in which 
 
 Written in plain JavaScript, WebGL 2 and GLSL, with no libraries. Typeface: Afacad Flux (SIL Open Font License).
 
-Made by Sepideh Zamani, LucidaLab. Code written with Claude.
+Made by Sepideh Zamani, LucidaLab.
